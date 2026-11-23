@@ -1,4 +1,4 @@
 #!/bin/sh
 set -eu
 cd "$(dirname "$0")"
-container build -f Dockerfile.pi -t pi-sandbox .
+container build -f Dockerfile.pi -t pi-sandbox --build-arg PI_CACHE="$(date +%s)" .
